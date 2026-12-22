@@ -1,0 +1,6 @@
+{
+  "name": "Jase",
+  "description": "TikTok task management dashboard with integrated team collaboration tools and real-time project tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
